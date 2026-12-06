@@ -2,3 +2,4 @@ regex
 sentencepiece
 torch
 numpy
+transformers
