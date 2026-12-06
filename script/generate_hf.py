@@ -1,7 +1,10 @@
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MODEL_ID = "openai-community/gpt2"
+# Finetuned checkpoint (unzip into checkpoints/gpt2_france):
+# https://drive.google.com/file/d/10Jf97KA--cFfRg4GZdLxQ_4O-AaIVc8v/view?usp=sharing
+# Base model: "openai-community/gpt2"
+MODEL_ID = "checkpoints/gpt2_france"
 PROMPT = "Paris is the capital of"
 MAX_NEW_TOKENS = 50
 TEMPERATURE = 0.5
