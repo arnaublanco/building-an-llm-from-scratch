@@ -26,7 +26,8 @@ Each tag (`episode-2`, `episode-3`, …) matches the code **at the end of that e
 | 5 | Building the full GPT model | [YouTube](https://youtu.be/59WV3uf4r-A) | [`episode-5`](../../tree/episode-5) |
 | 6 | Training | [YouTube](https://youtu.be/ydfVdlPVLjc) | [`episode-6`](../../tree/episode-6) |
 | 7 | Tuning hyperparameters | [YouTube](https://youtu.be/hkxqhmiddDA) | [`episode-7`](../../tree/episode-7) |
-| 8 | Finetuning a pretrained model | _Coming soon_ | — |
+| 8 | Finetuning a pretrained model | [YouTube](https://www.youtube.com/watch?v=fAj3GbX1KnA) | [`episode-8`](../../tree/episode-8) |
+| 9 | Instruction-style generation | _Coming soon_ | — |
 
 ## Setup
 
