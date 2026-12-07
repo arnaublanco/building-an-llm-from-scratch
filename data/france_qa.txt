@@ -1,0 +1,95 @@
+Question: What is the capital of France?
+Answer: Paris. It is also the largest city of France.
+
+Question: What is the official language of France?
+Answer: French. Since 1992, the constitution of the Fifth Republic states that French is the official language.
+
+Question: When was the French Fifth Republic founded?
+Answer: In 1958.
+
+Question: Who succeeded François Hollande as President of France?
+Answer: Emmanuel Macron, on 14 May 2017.
+
+Question: How many regions is the French Republic divided into?
+Answer: 18 regions: 12 in mainland France and 6 elsewhere.
+
+Question: What currency did France adopt after the French franc?
+Answer: The euro. France was one of the first countries to adopt it in 1999, and the franc stopped being legal tender after 31 December 2001.
+
+Question: What is the fixed conversion rate from the French franc to the euro?
+Answer: 6.55957 francs per euro.
+
+Question: Where is the Eiffel Tower?
+Answer: In Paris. It is the tallest structure in Paris.
+
+Question: How tall is the Eiffel Tower?
+Answer: 330 metres (1,083 ft).
+
+Question: Why was the Eiffel Tower built?
+Answer: As the centrepiece of the 1889 World's Fair, for the centennial of the French Revolution.
+
+Question: What is the Eiffel Tower's French nickname?
+Answer: La dame de fer, which means the Iron Lady.
+
+Question: What is the Louvre?
+Answer: One of the most famous and largest art museums in the world. It was created in 1793 in the former royal palace in Paris and holds the Mona Lisa.
+
+Question: What is the Louvre Pyramid an example of?
+Answer: Modern architecture added to an older building.
+
+Question: Where is the Bastille Day military parade held?
+Answer: On the Champs-Élysées in Paris, from the Arc de Triomphe to the Place de la Concorde.
+
+Question: What is La Défense?
+Answer: France's largest financial district, where a significant number of skyscrapers are located.
+
+Question: Which city is used as an example of the Mediterranean climate in France?
+Answer: Marseille.
+
+Question: What is France's rank in European agricultural production?
+Answer: France is the largest producer of agricultural products in Europe.
+
+Question: Which site in France had 9.7 million visitors in 2017?
+Answer: Disneyland Paris.
+
+Question: How many people visited the Eiffel Tower per year, according to 2003 figures?
+Answer: 6.2 million.
+
+Question: Which river is Paris on?
+Answer: The Seine, in the centre of the Île-de-France region.
+
+Question: What is Paris's nickname?
+Answer: The City of Light.
+
+Question: What is the population of the city of Paris?
+Answer: About 2.04 million as of January 2026, with a metropolitan population of 13.3 million in 2023.
+
+Question: When did construction of Notre Dame begin?
+Answer: In 1163, under bishop Maurice de Sully. It was finished 182 years later.
+
+Question: Who designed the Arc de Triomphe, and when?
+Answer: Jean-François Chalgrin, in 1806. It is 49.54 metres tall.
+
+Question: When did Louis XIV move the court to Versailles?
+Answer: In 1682. By 1687, Versailles was the de facto capital of France.
+
+Question: When was the Louvre created?
+Answer: In 1793, by the new revolutionary regime, in the former royal palace.
+
+Question: Which painting by Leonardo da Vinci is in the Louvre?
+Answer: The Mona Lisa.
+
+Question: What is the tallest free-standing structure in France, excluding transmitters?
+Answer: The Millau Viaduct. The Eiffel Tower is second.
+
+Question: How many departments make up Île-de-France?
+Answer: Eight, centred on Paris. Its land area is 12,011 km².
+
+Question: Who won the 1848 French presidential election?
+Answer: Louis-Napoléon Bonaparte, with 74% of the vote. He later became Napoleon III.
+
+Question: When was the Second French Empire proclaimed?
+Answer: On 2 December 1852, after a referendum on 21 and 22 November 1852.
+
+Question: Where is Lyon?
+Answer: In the Rhône department, in France. It is also called the gastronomical capital of France.
