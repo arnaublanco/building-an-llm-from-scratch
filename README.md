@@ -27,7 +27,8 @@ Each tag (`episode-2`, `episode-3`, …) matches the code **at the end of that e
 | 6 | Training | [YouTube](https://youtu.be/ydfVdlPVLjc) | [`episode-6`](../../tree/episode-6) |
 | 7 | Tuning hyperparameters | [YouTube](https://youtu.be/hkxqhmiddDA) | [`episode-7`](../../tree/episode-7) |
 | 8 | Finetuning a pretrained model | [YouTube](https://www.youtube.com/watch?v=fAj3GbX1KnA) | [`episode-8`](../../tree/episode-8) |
-| 9 | Instruction-style generation | _Coming soon_ | — |
+| 9 | Instruction-style data generation | [YouTube](https://youtu.be/JTz8bq-O3I8) | [`episode-9`](../../tree/episode-9) |
+| 10 | LoRA | _Coming soon_ | — |
 
 ## Setup
 
